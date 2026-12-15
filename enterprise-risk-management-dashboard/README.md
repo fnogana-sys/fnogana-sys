@@ -93,4 +93,30 @@ Key Risk Indicators included:
 
 This is an independent educational GRC portfolio project. All organisations, business scenarios, risk assessments and financial figures are fictional or illustrative. Proposed residual risk ratings are estimates and do not represent verified control outcomes.
 
+---
+
+## Project Visual Evidence
+
+### 1. Executive Risk Dashboard
+
+The dashboard presents the overall risk exposure, expected annual losses, proposed control investments and risk monitoring indicators.
+
+![Executive Risk Dashboard](Dashboard1.png)
+
+### 2. Before Treatment Risk Heat Map
+
+This heat map shows the initial risk exposure using a 5 × 5 likelihood and impact matrix.
+
+![Before Treatment Risk Heat Map](before-treatment-heatmap.png)
+
+### 3. After Treatment Risk Heat Map
+
+This heat map presents the proposed residual risk positions following the recommended treatments.
+
+![After Treatment Risk Heat Map](after-treatment-heatmap.png)
+
+## Data Disclaimer
+
+This is an independent educational GRC portfolio project. All organisation names, business scenarios, risk assessments and financial figures are fictional or illustrative. Residual risk ratings are proposed estimates and do not represent verified control outcomes.
+
 
