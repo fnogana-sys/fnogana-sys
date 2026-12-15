@@ -89,13 +89,13 @@ The dashboard presents the overall risk exposure, expected annual losses, propos
 
 This heat map shows the initial risk exposure using a 5 × 5 likelihood and impact matrix.
 
-![Before Treatment Risk Heat Map](before-treatment-heatmap.png)
+![Before Treatment Risk Heat Map](before-treatment-heatmap-clean.png)
 
 ### 3. After Treatment Risk Heat Map
 
 This heat map presents the proposed residual risk positions following the recommended treatments.
 
-![After Treatment Risk Heat Map](after-treatment-heatmap.png)
+![After Treatment Risk Heat Map](after-treatment-heatmap-clean.png)
 
 ## Data Disclaimer
 
