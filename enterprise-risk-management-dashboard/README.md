@@ -101,4 +101,24 @@ This heat map presents the proposed residual risk positions following the recomm
 
 This is an independent educational GRC portfolio project. All organisation names, business scenarios, risk assessments and financial figures are fictional or illustrative. Residual risk ratings are proposed estimates and do not represent verified control outcomes.
 
+Project Visual Evidence
+
+1. Executive Risk Dashboard
+
+The dashboard presents overall risk exposure, expected annual losses, proposed control investments and risk monitoring indicators.
+
+
+2. Before Treatment Risk Heat Map
+
+This heat map shows the initial risk exposure using a 5 × 5 likelihood and impact matrix.
+
+3. After Treatment Risk Heat Map
+
+This heat map presents the proposed residual risk positions following the recommended treatments.
+
+
+Data Disclaimer
+
+This is an independent educational GRC portfolio project. All organisation names, business scenarios, risk assessments and financial figures are fictional or illustrative. Proposed residual risk ratings are estimates and do not represent verified control outcomes.
+
 
