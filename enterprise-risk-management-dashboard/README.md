@@ -75,24 +75,6 @@ Key Risk Indicators included:
 - Security control evaluation.
 - Risk treatment prioritisation.
 - Executive risk communication.
-- ## Project Visual Evidence
-
-### Executive Risk Dashboard
-
-![Enterprise Risk Dashboard](Dashboard1.png)
-
-### Before Treatment Risk Heat Map
-
-![Before Treatment Heat Map](before-treatment-heatmap.png)
-
-### After Treatment Risk Heat Map
-
-![After Treatment Heat Map](after-treatment-heatmap.png)
-
-### Data Disclaimer
-
-This is an independent educational GRC portfolio project. All organisations, business scenarios, risk assessments and financial figures are fictional or illustrative. Proposed residual risk ratings are estimates and do not represent verified control outcomes.
-
 ---
 
 ## Project Visual Evidence
