@@ -97,10 +97,6 @@ This heat map presents the proposed residual risk positions following the recomm
 
 ![After Treatment Risk Heat Map](after-treatment-heatmap-clean.png)
 
-## Data Disclaimer
-
-This is an independent educational GRC portfolio project. All organisation names, business scenarios, risk assessments and financial figures are fictional or illustrative. Residual risk ratings are proposed estimates and do not represent verified control outcomes.
-
 Project Visual Evidence
 
 1. Executive Risk Dashboard
